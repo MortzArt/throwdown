@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "match": {
+      "type": "enum",
+      "label": "Match",
+      "description": "How many rounds win a match. A draw is played again.",
+      "default": "3",
+      "options": [
+        {
+          "value": "2",
+          "label": "First to 2"
+        },
+        {
+          "value": "3",
+          "label": "First to 3"
+        },
+        {
+          "value": "5",
+          "label": "First to 5"
+        },
+        {
+          "value": "0",
+          "label": "Endless (just keep score)"
+        }
+      ]
+    },
+    "speed": {
+      "type": "enum",
+      "label": "Count",
+      "description": "How fast the bar counts rock, paper, scissors.",
+      "default": "normal",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Playground (1.8 s)"
+        },
+        {
+          "value": "fast",
+          "label": "Quick (1.2 s)"
+        }
+      ]
+    },
+    "opponent": {
+      "type": "enum",
+      "label": "The bar plays",
+      "description": "The bar always draws its hand at random before the count and never sees yours. A character only bends the odds.",
+      "default": "fair",
+      "options": [
+        {
+          "value": "fair",
+          "label": "Pure luck (1 in 3 each)"
+        },
+        {
+          "value": "habit",
+          "label": "Has a favourite (1 in 2, new every match)"
+        },
+        {
+          "value": "copycat",
+          "label": "Copycat (your last hand, 1 in 2)"
+        }
+      ]
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sound",
+      "description": "The count, the throws and the results.",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,594 @@
+{
+ "anim": "animations/throwdown.anim",
+ "fps": 25,
+ "frame_ms": 40,
+ "hands": [
+  {
+   "key": "r",
+   "name": "rock",
+   "beats": "s",
+   "move": "smash",
+   "input": "start",
+   "action": "press",
+   "label": "START"
+  },
+  {
+   "key": "p",
+   "name": "paper",
+   "beats": "r",
+   "move": "wrap",
+   "input": "wheel",
+   "action": "step, either way",
+   "label": "WHEEL"
+  },
+  {
+   "key": "s",
+   "name": "scissors",
+   "beats": "p",
+   "move": "snip",
+   "input": "ok",
+   "action": "press",
+   "label": "OK"
+  }
+ ],
+ "throw_section": "throw_<you><bar>",
+ "sections": [
+  {
+   "name": "title",
+   "first": 0,
+   "last": 149,
+   "frames": 150,
+   "ms": 6000,
+   "loop": true,
+   "starts": "rest",
+   "ends": null,
+   "bytes": 2314
+  },
+  {
+   "name": "idle",
+   "first": 150,
+   "last": 209,
+   "frames": 60,
+   "ms": 2400,
+   "loop": true,
+   "starts": "rest",
+   "ends": null,
+   "bytes": 1254
+  },
+  {
+   "name": "count",
+   "first": 210,
+   "last": 253,
+   "frames": 44,
+   "ms": 1760,
+   "loop": false,
+   "starts": "rest",
+   "ends": "raised",
+   "bytes": 4153
+  },
+  {
+   "name": "count_fast",
+   "first": 254,
+   "last": 283,
+   "frames": 30,
+   "ms": 1200,
+   "loop": false,
+   "starts": "rest",
+   "ends": "raised",
+   "bytes": 3528
+  },
+  {
+   "name": "wait",
+   "first": 284,
+   "last": 299,
+   "frames": 16,
+   "ms": 640,
+   "loop": true,
+   "starts": "raised",
+   "ends": null,
+   "bytes": 1639
+  },
+  {
+   "name": "throw_rr",
+   "first": 300,
+   "last": 371,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2555
+  },
+  {
+   "name": "throw_rp",
+   "first": 372,
+   "last": 443,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 3009
+  },
+  {
+   "name": "throw_rs",
+   "first": 444,
+   "last": 515,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2914
+  },
+  {
+   "name": "throw_pr",
+   "first": 516,
+   "last": 587,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2997
+  },
+  {
+   "name": "throw_pp",
+   "first": 588,
+   "last": 659,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2737
+  },
+  {
+   "name": "throw_ps",
+   "first": 660,
+   "last": 731,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 3342
+  },
+  {
+   "name": "throw_sr",
+   "first": 732,
+   "last": 803,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2898
+  },
+  {
+   "name": "throw_sp",
+   "first": 804,
+   "last": 875,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 3307
+  },
+  {
+   "name": "throw_ss",
+   "first": 876,
+   "last": 947,
+   "frames": 72,
+   "ms": 2880,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 2959
+  },
+  {
+   "name": "slow",
+   "first": 948,
+   "last": 983,
+   "frames": 36,
+   "ms": 1440,
+   "loop": false,
+   "starts": "raised",
+   "ends": "rest",
+   "bytes": 1589
+  },
+  {
+   "name": "champ",
+   "first": 984,
+   "last": 1043,
+   "frames": 60,
+   "ms": 2400,
+   "loop": false,
+   "starts": "rest",
+   "ends": null,
+   "bytes": 2238
+  },
+  {
+   "name": "beaten",
+   "first": 1044,
+   "last": 1103,
+   "frames": 60,
+   "ms": 2400,
+   "loop": false,
+   "starts": "rest",
+   "ends": null,
+   "bytes": 2197
+  }
+ ],
+ "cues": {
+  "count": {
+   "seal_ms": 80,
+   "beats_ms": [
+    320,
+    800,
+    1280
+   ],
+   "shoot_ms": 1760,
+   "lock_ms": 1520,
+   "end_ms": 1760
+  },
+  "count_fast": {
+   "seal_ms": 80,
+   "beats_ms": [
+    240,
+    560,
+    880
+   ],
+   "shoot_ms": 1200,
+   "lock_ms": 960,
+   "end_ms": 1200
+  },
+  "throw": {
+   "hit_ms": 40,
+   "shout_end_ms": 280,
+   "move_ms": 800,
+   "contact_ms": {
+    "smash": 920,
+    "wrap": 920,
+    "snip": 1000,
+    "bump": 880
+   },
+   "result_ms": 1600,
+   "rest_ms": 2720,
+   "end_ms": 2880
+  },
+  "wait": {
+   "nudge_after_shoot_ms": 400,
+   "give_up_after_shoot_ms": 2400
+  },
+  "slow": {
+   "word_ms": 120,
+   "rest_ms": 1280,
+   "end_ms": 1440
+  },
+  "match": {
+   "banner_ms": 320,
+   "end_ms": 2400
+  }
+ },
+ "input": {
+  "lock_lead_ms": 240,
+  "start_guard_ms": 250,
+  "wheel_after_ok_ms": 200,
+  "wheel_hold_ms": 80,
+  "quiet_before_lock_ms": 400
+ },
+ "front": {
+  "anim": {
+   "x": 0,
+   "y": 0,
+   "z_index": 2
+  },
+  "pips": {
+   "y": 14,
+   "width": 2,
+   "height": 2,
+   "step": 3,
+   "you_x": 20,
+   "bar_x": 50,
+   "z_index": 1
+  },
+  "score": {
+   "font": "bold",
+   "y": -2,
+   "you_right": 32,
+   "dash_mid": 36,
+   "bar_left": 40,
+   "z_index": 1
+  },
+  "mid": [
+   20,
+   51
+  ],
+  "wide": [
+   16,
+   55
+  ]
+ },
+ "back": {
+  "legend": {
+   "x": 0,
+   "y": 0
+  },
+  "lines_x": 0,
+  "lines_y": [
+   39,
+   49,
+   59,
+   69
+  ],
+  "you_hand": {
+   "x": 0,
+   "y": 2
+  },
+  "bar_hand": {
+   "x": 96,
+   "y": 2
+  },
+  "versus": {
+   "x": 68,
+   "y": 8
+  },
+  "result": {
+   "x": 68,
+   "y": 32
+  },
+  "after_y": [
+   49,
+   59,
+   69
+  ],
+  "hand": [
+   40,
+   28
+  ],
+  "legend_size": [
+   136,
+   36
+  ],
+  "max_x": 136
+ },
+ "colors": {
+  "you": "#FFC421FF",
+  "bar": "#35D0FFFF",
+  "you_slot": "#6B5210FF",
+  "bar_slot": "#14506BFF",
+  "dash": "#8A8A9AFF",
+  "back_bright": "#FFFFFFFF",
+  "back_plain": "#AAAAAAFF",
+  "back_quiet": "#777777FF"
+ },
+ "led": {
+  "win": "#00FF60FF",
+  "lose": "#FF2020FF",
+  "draw": "#FFB000FF",
+  "match_won": "#FFD23FFF",
+  "match_lost": "#FF2020FF"
+ },
+ "opponents": {
+  "fair": {
+   "favoured": null,
+   "chance": null
+  },
+  "habit": {
+   "favoured": "a hand drawn 1 in 3 when a match starts (endless: every 5 rounds)",
+   "chance": 0.5
+  },
+  "copycat": {
+   "favoured": "the hand you threw in the round before",
+   "chance": 0.5
+  }
+ },
+ "storage": {
+  "key": "throwdown",
+  "example": {
+   "v": 1,
+   "you": 2,
+   "bar": 1,
+   "streak": 2,
+   "best": 7,
+   "w": 45,
+   "l": 39,
+   "d": 20,
+   "mw": 6,
+   "ml": 5,
+   "yt": [
+    40,
+    31,
+    33
+   ],
+   "bt": [
+    35,
+    34,
+    35
+   ],
+   "last": "WLDWW",
+   "prev": "p",
+   "fav": "s"
+  }
+ },
+ "sounds": [
+  {
+   "name": "seal",
+   "ms": 90,
+   "when": "Start begins a round: the bar's hand is drawn and sealed",
+   "character": "a small latch closing: one dry click with a short metallic tail"
+  },
+  {
+   "name": "beat1",
+   "ms": 70,
+   "when": "ROCK, the first beat of the count",
+   "character": "a wooden knock, low"
+  },
+  {
+   "name": "beat2",
+   "ms": 70,
+   "when": "PAPER, the second beat",
+   "character": "the same knock, a tone higher"
+  },
+  {
+   "name": "beat3",
+   "ms": 70,
+   "when": "SCISSORS, the third beat",
+   "character": "the same knock, another tone higher"
+  },
+  {
+   "name": "pick_r",
+   "ms": 60,
+   "when": "Start pressed during the count: your hand is rock",
+   "character": "a short low thud, a fist on a table"
+  },
+  {
+   "name": "pick_p",
+   "ms": 80,
+   "when": "the wheel turned during the count: your hand is paper",
+   "character": "a soft swish of noise, a sheet turned over"
+  },
+  {
+   "name": "pick_s",
+   "ms": 60,
+   "when": "OK pressed during the count: your hand is scissors",
+   "character": "one bright metallic snip"
+  },
+  {
+   "name": "shoot",
+   "ms": 160,
+   "when": "the hands open (the hit of a throw)",
+   "character": "a punchy slap with a bright accent on top: the loudest sound of the round"
+  },
+  {
+   "name": "smash",
+   "ms": 180,
+   "when": "rock lands on scissors",
+   "character": "a heavy crunch: a thump with broken metal in it"
+  },
+  {
+   "name": "wrap",
+   "ms": 220,
+   "when": "paper lands on rock",
+   "character": "paper rustling down and a muffled thump"
+  },
+  {
+   "name": "snip",
+   "ms": 220,
+   "when": "scissors cut paper",
+   "character": "two quick metallic snips, 120 ms apart"
+  },
+  {
+   "name": "bump",
+   "ms": 120,
+   "when": "equal hands meet",
+   "character": "a dull rubbery bonk"
+  },
+  {
+   "name": "win",
+   "ms": 350,
+   "when": "WIN! comes on",
+   "character": "three quick rising notes, bright"
+  },
+  {
+   "name": "lose",
+   "ms": 350,
+   "when": "LOSE comes on",
+   "character": "two falling notes, soft and round, not harsh"
+  },
+  {
+   "name": "draw",
+   "ms": 200,
+   "when": "DRAW comes on",
+   "character": "the same note twice, level"
+  },
+  {
+   "name": "slow",
+   "ms": 300,
+   "when": "TOO SLOW",
+   "character": "a slide down, a deflating whistle"
+  },
+  {
+   "name": "champ",
+   "ms": 900,
+   "when": "you take the match",
+   "character": "a small fanfare: four rising notes and a held last one"
+  },
+  {
+   "name": "beaten",
+   "ms": 700,
+   "when": "the bar takes the match",
+   "character": "three falling notes, the last one long and wobbling"
+  }
+ ],
+ "settings": {
+  "match": {
+   "type": "enum",
+   "label": "Match",
+   "description": "How many rounds win a match. A draw is played again.",
+   "default": "3",
+   "options": [
+    {
+     "value": "2",
+     "label": "First to 2"
+    },
+    {
+     "value": "3",
+     "label": "First to 3"
+    },
+    {
+     "value": "5",
+     "label": "First to 5"
+    },
+    {
+     "value": "0",
+     "label": "Endless (just keep score)"
+    }
+   ]
+  },
+  "speed": {
+   "type": "enum",
+   "label": "Count",
+   "description": "How fast the bar counts rock, paper, scissors.",
+   "default": "normal",
+   "options": [
+    {
+     "value": "normal",
+     "label": "Playground (1.8 s)"
+    },
+    {
+     "value": "fast",
+     "label": "Quick (1.2 s)"
+    }
+   ]
+  },
+  "opponent": {
+   "type": "enum",
+   "label": "The bar plays",
+   "description": "The bar always draws its hand at random before the count and never sees yours. A character only bends the odds.",
+   "default": "fair",
+   "options": [
+    {
+     "value": "fair",
+     "label": "Pure luck (1 in 3 each)"
+    },
+    {
+     "value": "habit",
+     "label": "Has a favourite (1 in 2, new every match)"
+    },
+    {
+     "value": "copycat",
+     "label": "Copycat (your last hand, 1 in 2)"
+    }
+   ]
+  },
+  "sound": {
+   "type": "boolean",
+   "label": "Sound",
+   "description": "The count, the throws and the results.",
+   "default": true
+  }
+ }
+}
