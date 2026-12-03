@@ -19,3 +19,10 @@ dist
 # The contact sheets of tools/make_art.py: made again by every run
 tools/sheets/
 tools/sounds/
+
+# Kept out of the public repository by BUSY Bar Emulator
+.busy/
+submission/
+._*
+Thumbs.db
+desktop.ini

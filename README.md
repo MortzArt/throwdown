@@ -47,4 +47,8 @@ npm run app:install   # on a BUSY Bar connected over USB
 
 Or open the folder in BUSY Bar Emulator and press Refresh.
 
+## License
+
+MIT: see [LICENSE](LICENSE).
+
 Made for [BUSY Bar](https://busy.app).
