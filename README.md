@@ -4,14 +4,20 @@
 
 Rock paper scissors against the bar. Press Start, and while the two gloved hands count rock, paper, scissors, throw yours with a gesture: thump Start for rock, stroke the wheel for paper, click OK for scissors. On shoot both hands open on the same frame, and the winner's move plays out.
 
-<img src="screenshots/front-1@8x.png" width="576" alt="Throwdown, the front display">
-<img src="screenshots/front-2@8x.png" width="576" alt="Throwdown, the front display">
-<img src="screenshots/front-3@8x.png" width="576" alt="Throwdown, the front display">
-<img src="screenshots/front-4@8x.png" width="576" alt="Throwdown, the front display">
-<img src="screenshots/front-5@8x.png" width="576" alt="Throwdown, the front display">
-<img src="screenshots/back-1@8x.png" width="480" alt="Throwdown, the back display">
-<img src="screenshots/back-2@8x.png" width="480" alt="Throwdown, the back display">
-<img src="screenshots/back-3@8x.png" width="480" alt="Throwdown, the back display">
+<img src="screenshots/front-1@8x.png" width="576" alt="Throwdown on a BUSY Bar: scissors beat paper: WIN!">
+<img src="screenshots/front-2@8x.png" width="576" alt="Throwdown on a BUSY Bar: the count, the bar's hand sealed">
+<img src="screenshots/front-3@8x.png" width="576" alt="Throwdown on a BUSY Bar: SHOOT!">
+<img src="screenshots/front-4@8x.png" width="576" alt="Throwdown on a BUSY Bar: a draw">
+<img src="screenshots/front-5@8x.png" width="576" alt="Throwdown on a BUSY Bar: the score, 1-2">
+<img src="screenshots/front-6@8x.png" width="576" alt="Throwdown on a BUSY Bar: YOU WIN! the match">
+<img src="screenshots/front-7@8x.png" width="576" alt="Throwdown on a BUSY Bar: ready: OK is scissors">
+<img src="screenshots/back-1@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: the round">
+<img src="screenshots/back-2@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: change it until shoot">
+<img src="screenshots/back-3@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: the round">
+<img src="screenshots/back-4@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: the round">
+<img src="screenshots/back-5@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: the match and the stats">
+<img src="screenshots/back-6@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: you win the match">
+<img src="screenshots/back-7@4x.png" width="480" alt="Throwdown on a BUSY Bar, the back display: which key is which hand">
 
 ## How to use
 
